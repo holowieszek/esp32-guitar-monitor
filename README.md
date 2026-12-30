@@ -50,7 +50,6 @@ All from one flat and one pair of boards. Yours will differ.
 
 - **Range:** it crackles in the far corners of the flat.
 - **Battery level:** reads 0 V on the finished receiver, cause not found. Without it the low battery warning does not work either.
-- **Status LED:** on the finished receiver it stays on even without a signal, instead of blinking. Probably a wiring fault, not checked yet.
 - **No headphone amplifier.** The headphones hang on the line output of the DAC, which has 470 ohm in series. Low-impedance
   headphones are quiet.
 - **Battery life** has not been measured.
