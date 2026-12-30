@@ -53,7 +53,8 @@ All from one flat and one pair of boards. Yours will differ.
 - **No headphone amplifier.** The headphones hang on the line output of the DAC, which has 470 ohm in series. Low-impedance
   headphones are quiet.
 - **Battery life** has not been measured.
-- In some evenings more sound is missing than during the day, although the signal is strong. Cause unknown.
+- **Crowded 2.4 GHz band:** on some evenings more sound is missing than during the day, although the signal is strong. The likely cause is
+  interference from neighbours' Wi-Fi and other devices. ESP-NOW was also not made for live audio: nothing reserves air time for it.
 
 ## Safety
 
