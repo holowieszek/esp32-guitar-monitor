@@ -39,7 +39,7 @@ flowchart LR
 
 | | |
 |---|---|
-| Delay of the wireless link (USB, radio, buffer, DAC) | 10.95 ms measured with an 8 ms buffer, about 17 ms calculated with 14 ms |
+| Delay of the wireless link (USB, radio, buffer, DAC) | 10.95 ms measured with an 8 ms buffer, 16.95 ms measured with 14 ms |
 | Input of the audio interface to the headphones | about 20 ms with a 14 ms buffer, calculated |
 | Missing sound near the desk, 14 ms buffer | 0-0.04 % at a signal above -60 dBm |
 | Missing sound at a weak signal, below -70 dBm | 2.1 %, audible as crackling |
@@ -60,3 +60,7 @@ All from one flat and one pair of boards. Yours will differ.
 
 It contains a lithium-ion cell. Use a cell with a protection board, check the polarity with a multimeter before connecting
 anything, and do not solder directly to the cell. Details are in the [how-to](docs/HOWTO.md#3-power).
+
+## License
+
+[MIT](LICENSE), for the code, the case files and the documentation.
