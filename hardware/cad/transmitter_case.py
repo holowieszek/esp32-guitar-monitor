@@ -15,7 +15,7 @@ import cadquery as cq
 HERE = Path(__file__).resolve().parent.parent
 BL, BW, BR = 20.955, 17.78, 1.905          # board
 MAG_D, MAG_H = 10.0, 5.0                   # magnet
-POCKET_D, POCKET_H = 10.3, 5.4             # the roof of the pocket is a bridge and sags 0.1-0.2 mm
+POCKET_D, POCKET_H = 10.8, 5.4             # 10.3 was too tight in print; the roof of the pocket is a bridge and sags 0.1-0.2 mm
 WALL, FLOOR = 1.6, 1.6
 ZB = POCKET_H + 0.8 + 1.2                  # underside of the board: roof 0.8, room for solder 1.2
 HEAD = 4.8                                 # above a 1.6 mm board
