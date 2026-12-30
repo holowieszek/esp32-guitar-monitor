@@ -1,0 +1,3 @@
+# Only for bench tests of this firmware on the receiver board (same USB peripheral)
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y

@@ -1,0 +1,16 @@
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ESP_WIFI_SOFTAP_SUPPORT=n
+# No power saving, full radio calibration, no periodic retuning: the settings of the link test
+CONFIG_ESP_WIFI_STA_DISCONNECTED_PM_ENABLE=n
+# On the C6 this option would switch the previous one on again (no Bluetooth or Thread here)
+CONFIG_ESP_COEX_SW_COEXIST_ENABLE=n
+CONFIG_ESP_PHY_RF_CAL_FULL=y
+CONFIG_ESP_PHY_PLL_TRACK_PERIOD_MS=1800000
+# The USB port carries binary frames: no console and no log output anywhere
+CONFIG_ESP_CONSOLE_NONE=y
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+CONFIG_BOOTLOADER_LOG_LEVEL_NONE=y
+CONFIG_LOG_DEFAULT_LEVEL_NONE=y
+# Restart after a crash; STATS tells the reason of the last restart
+CONFIG_ESP_SYSTEM_PANIC_SILENT_REBOOT=y

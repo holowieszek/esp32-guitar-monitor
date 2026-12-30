@@ -1,0 +1,24 @@
+menu "Guitar monitor transmitter"
+    config GM_TX_CHANNEL
+        int "Wi-Fi channel"
+        range 1 13
+        default 8
+        help
+            Used until another channel is set with a CONTROL message (tx_channel), which is kept in NVS.
+    config GM_TX_RECEIVER_MAC
+        string "MAC address of the receiver"
+        default "02:00:00:00:00:01"
+        help
+            Placeholder: set the address of your own receiver, see docs/HOWTO.md. Nothing arrives without it.
+    config GM_TX_EXT_ANTENNA
+        int "Antenna of the XIAO ESP32-C6: 0 = built-in, 1 = U.FL connector"
+        range 0 1
+        default 1
+    config GM_TX_POWER
+        int "Maximum transmit power in 0.25 dBm"
+        range 8 80
+        default 68
+        help
+            68 = 17 dBm. Above 18 dBm the 24 Mbit/s signal of the XIAO ESP32-C6 is distorted: half of the packets
+            and more are lost at a strong signal (2026-12-29). The legal limit in Europe is 20 dBm EIRP, antenna gain included.
+endmenu

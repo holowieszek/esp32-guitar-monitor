@@ -1,0 +1,15 @@
+build*/
+managed_components/
+sdkconfig
+sdkconfig.old
+__pycache__/
+*.pyc
+*.log
+# results of the sender and the tools
+measurements/
+sender/guitar-monitor-tx
+sender/tests/tone_src
+sender/tests/out/
+# output of the CAD scripts; the finished files are in hardware/
+hardware/cad/stl/
+hardware/cad/*.step

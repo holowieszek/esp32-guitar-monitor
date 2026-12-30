@@ -1,0 +1,27 @@
+menu "Guitar monitor receiver"
+    config GM_DMA_FRAMES
+        int "Frames per I2S DMA buffer (also the render period)"
+        range 16 128
+        default 24
+        help
+            48 frames = 1 ms. 24 since 2026-12-29: 1.0 ms less delay (measured); rendering takes at most 0.45 of the 0.5 ms.
+    config GM_DMA_DESC
+        int "Number of I2S DMA buffers"
+        range 2 8
+        default 3
+        help
+            Fixed output delay = (buffers - 1) * frames. The audio task may be late by at most the same time.
+            2 is the minimum the driver supports.
+    config GM_WIFI_COUNTRY
+        string "Wi-Fi country code"
+        default "01"
+        help
+            01 = world safe mode: channels 1-11. Set your country (for example PL) if the router uses channel 12
+            or 13. After connecting, the country information of the router is used.
+    config GM_RECORD
+        bool "Console command record: copy of the I2S samples, for analysis"
+        depends on SPIRAM
+        default n
+        help
+            Needs PSRAM. Build with sdkconfig.record; the normal firmware does not contain it.
+endmenu

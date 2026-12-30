@@ -1,0 +1,2 @@
+# Experiment: without block ack aggregation the receive reorder window cannot hold packets back. See README.
+CONFIG_ESP_WIFI_AMPDU_RX_ENABLED=n
