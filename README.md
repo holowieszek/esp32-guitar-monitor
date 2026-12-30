@@ -5,7 +5,7 @@ plugged into the computer over USB, the other sits in a 3D-printed box on the be
 
 ![The finished receiver in a hand: rocker switch, LED, volume knob and audio cable on top](docs/images/receiver-in-hand.jpg)
 
-The story behind it, with all measurements: **[Cutting the headphone cable](https://mateuszholowieszko.com/diy-wireless-guitar-monitor-esp32/)**
+The story behind it, with all measurements: **[A wireless guitar monitor built from workshop junk](https://mateuszholowieszko.com/diy-wireless-guitar-monitor-esp32/)**
 on [mateuszholowieszko.com](https://mateuszholowieszko.com/).
 
 **Want to build it? Start with [docs/HOWTO.md](docs/HOWTO.md).**
