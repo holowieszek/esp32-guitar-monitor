@@ -41,6 +41,7 @@ Everything is in [`hardware`](../hardware). Material PLA, 0.2 mm layers, 0.4 mm 
 1. Print [`switch_gauge.stl`](../hardware/stl/switch_gauge.stl) first (a few minutes) and see which opening your switch fits.
 2. Print `receiver_case_print.3mf` (all four parts on one plate, about 3 h, 90 g), or the STL files one by one.
 3. Print `pcb_template_print.3mf` (46 min). It has the outline and all holes of the carrier board.
+4. Optional: print `transmitter_case_print.3mf` (27 min), a small box for the transmitter with a magnet in the bottom.
 
 With a Bambu Lab printer open the 3MF files in Bambu Studio and choose your printer. For any other printer use the STL files;
 they are already turned the right way. Settings that matter are in [`hardware/README.md`](../hardware/README.md).
